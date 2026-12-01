@@ -2,18 +2,18 @@
 
 **BSIT Student | Aspiring Developer | Creative Thinker**
 
-I'm studying Information Technology at National University–Clark and building my foundations in programming, technology, and practical problem-solving.
+I'm an Information Technology student at National University–Clark, currently building my skills in programming, technology, and problem-solving.
 
-### Currently exploring
+### Currently Learning
 - Java and programming fundamentals
 - Git and GitHub
-- Web development basics
-- Interactive experiences and game development
+- Web development
+- Software development concepts
 
-### What you'll find here
-This GitHub contains my coursework, experiments, and personal projects as I learn and improve. I'll keep project descriptions honest and update them as each piece of work develops.
+### What You'll Find Here
+This profile showcases my coursework, practice activities, experiments, and personal projects. I'm continuously learning, improving, and documenting my progress as I develop my skills.
 
-### Guiding principle
+### Guiding Principle
 *Learn with curiosity. Build with purpose. Improve through practice.*
 
-🌐 **Portfolio:** https://yohan277.github.io
+🌐 **Portfolio:** [yohan277.github.io](https://yohan277.github.io)
