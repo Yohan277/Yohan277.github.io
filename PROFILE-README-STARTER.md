@@ -16,4 +16,4 @@ This GitHub contains my coursework, experiments, and personal projects as I lear
 ### Guiding principle
 *Learn with curiosity. Build with purpose. Improve through practice.*
 
-🌐 **Portfolio:** https://YOUR_GITHUB_USERNAME.github.io
+🌐 **Portfolio:** https://yohan277.github.io
