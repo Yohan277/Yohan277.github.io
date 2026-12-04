@@ -3,16 +3,28 @@ const menuButton = document.querySelector('.menu-toggle');
 const photo = document.querySelector('#profile-photo');
 const fallback = document.querySelector('#photo-fallback');
 
-// Show the portrait only if assets/profile.jpg exists.
 if (photo && fallback) {
-  photo.addEventListener('load', () => {
+  const showPhoto = () => {
     photo.style.display = 'block';
     fallback.style.display = 'none';
-  });
-  photo.addEventListener('error', () => {
+  };
+
+  const showFallback = () => {
     photo.style.display = 'none';
     fallback.style.display = 'grid';
-  });
+  };
+
+  photo.addEventListener('load', showPhoto);
+  photo.addEventListener('error', showFallback);
+
+  // Handle images that loaded before the listeners were attached.
+  if (photo.complete) {
+    if (photo.naturalWidth > 0) {
+      showPhoto();
+    } else {
+      showFallback();
+    }
+  }
 }
 
 // Mobile navigation.
