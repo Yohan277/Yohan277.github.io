@@ -129,3 +129,17 @@ a{color:inherit}
 @media(max-width:900px){.main-nav{gap:19px}.hero{min-height:620px}.portrait-card{height:430px}.focus-grid{grid-template-columns:repeat(2,1fr)}.about-layout{gap:6%}.journey-layout{gap:7%}}
 @media(max-width:640px){.site-header{height:72px;width:88vw}.menu-toggle{display:flex;flex-direction:column;gap:5px;background:#141e2d;border:0;border-radius:12px;padding:12px;margin-left:auto}.menu-toggle span{width:18px;height:2px;border-radius:2px;background:#e7effb}.main-nav{display:none;position:absolute;top:62px;left:0;right:0;padding:16px;background:#111a28;border-radius:17px;box-shadow:0 20px 45px #0008;flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.main-nav a{padding:13px 8px}.header-cta{padding:10px 13px;font-size:10px}.hero{grid-template-columns:1fr;padding-top:30px;padding-bottom:95px;gap:25px}.hero-copy{order:1}.portrait-wrap{order:0;justify-self:center;width:min(80%,330px);padding:8px}.portrait-card{height:340px;border-radius:25px}.portrait-placeholder span{font-size:130px}.portrait-hint{font-size:9px}.hero-title{font-size:clamp(74px,18vw,105px);margin:27px 0 20px}.hero-tagline{font-size:27px}.hero-description{font-size:12px}.hero-note{margin-top:27px;font-size:10px}.scroll-cue{bottom:30px}.section-space{padding-top:78px;padding-bottom:78px}.about-layout,.journey-layout{grid-template-columns:1fr;gap:27px}.section-title{font-size:clamp(42px,11vw,60px)}.about-copy .about-lead{font-size:15px}.principles-grid{grid-template-columns:1fr;gap:10px;margin-top:32px}.principle-card{padding:19px}.principle-card h3{margin-top:14px}.focus-heading,.work-heading{display:block}.focus-heading>p,.work-heading>p{margin-top:17px}.focus-grid{grid-template-columns:1fr 1fr;gap:9px;margin-top:32px}.focus-card{padding:18px 14px;min-height:215px}.focus-card h3{font-size:14px}.focus-card p{font-size:10px}.focus-tag{font-size:7px}.work-grid{grid-template-columns:1fr;gap:14px}.work-art{height:220px}.work-heading{margin-bottom:30px}.work-info{padding:17px 5px 8px}.work-info h3{font-size:16px}.work-info p:not(.work-type){font-size:10px}.status-pill{font-size:7px}.journey-cards{gap:10px}.journey-card{padding:19px}.contact-section{padding-top:60px;padding-bottom:60px}.contact-panel{padding:35px 24px;border-radius:22px}.contact-panel h2{font-size:46px}.contact-panel:after{font-size:180px;bottom:-48px}.site-footer{gap:10px}.site-footer p{font-size:6px;letter-spacing:.06em}.brand{font-size:29px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+/* Full-width background fix */
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #080b12;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+}
