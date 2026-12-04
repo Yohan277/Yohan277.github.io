@@ -143,16 +143,3 @@ body {
     min-height: 100vh;
     overflow-x: hidden;
 }
-
-/* Restore portrait alignment */
-@media (min-width: 641px) {
-    .portrait-wrap {
-        left: 45px;
-    }
-}
-
-@media (max-width: 640px) {
-    .portrait-wrap {
-        left: 0;
-    }
-}
