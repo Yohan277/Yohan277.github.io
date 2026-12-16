@@ -1,50 +1,57 @@
+
 import java.util.Scanner;
 
-public class TwoDim {
+public class ThreeDim {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+        int total = 0;
+        int threeDim1[][][] = {
+            {{10,20},{30,40}},
+            {{50,60},{70,80}}
+        };
 
-        int arr[][] = new int[3][3];
-        char choice;
-    do {
-        System.out.println("Input 9 elements (3x3): ");
-        for (int row = 0; row < 3; row++) {
-            for (int col = 0; col < 3; col++) {
-                arr[row][col] = scanner.nextInt();
+        Scanner sc = new Scanner(System.in);
+
+        char ans;
+        do {
+            total = 0;
+
+            System.out.println("Enter layer 0: ");
+
+            for (int ctr1 = 0; ctr1 < threeDim1[0].length; ctr1++) {
+                for (int ctr2 = 0; ctr2 < threeDim1[0][ctr1].length; ctr2++) {
+                    threeDim1[0][ctr1][ctr2] = sc.nextInt();
+                }
             }
-        }
-        System.out.println("\n\t\tRow Sum");
-        for (int row = 0; row < 3; row++) {
-        int rowSum = 0;
-            for (int col = 0; col < 3; col++) {
-                System.out.printf("%5d", arr[row][col]);
-                rowSum += arr[row][col];
+
+            System.out.println("Enter layer 1: ");
+
+            for (int ctr1 = 0; ctr1 < threeDim1[1].length; ctr1++) {
+                for (int ctr2 = 0; ctr2 < threeDim1[1][ctr1].length; ctr2++) {
+                    threeDim1[1][ctr1][ctr2] = sc.nextInt();
+                }
             }
-            System.out.printf("%10d\n", rowSum);
-        }
 
-        System.out.print("\nColumun sum");
-        for (int col = 0; col < 3; col++) {
-            int colSum = 0;
-            for (int row = 0; row < 3; row++) {
-                colSum += arr[row][col];
+            for (int l = 0; l < threeDim1.length; l++) {
+                System.out.println("Layers...." + l);
+
+                for (int r = 0; r < threeDim1[l].length; r++) {
+                    for (int c = 0; c < threeDim1[l][r].length; c++) {
+                        System.out.println("threeDim1[" + l + "][" + r + "][" + c + "]: "
+                                + threeDim1[l][r][c]);
+
+                        total += threeDim1[l][r][c];
+                    }
+                }
             }
-            System.out.printf("%5d", colSum);
-        }
-        int diag1 = 0, diag2 = 0;
-        for (int i = 0; i < 3; i++) {
-            diag1 += arr[i][i];
-            diag2 += arr[i][2 -i];
-        }
-        System.out.printf("\nDiagonal sum 1\t%d", diag1);
-        System.out.printf("\nDiagonal sum 2\t%d\n", diag2);
 
-        System.out.print("\nTry again? (y/n): ");
-        choice = scanner.next().charAt(0);
-        System.out.println();
+            System.out.println("Array has 8 numbers of elements.");
+            System.out.println("Total is " + total);
 
-    } while (choice == 'y' || choice == 'Y');
+            System.out.println("Do you want to try again Y/N: ");
+            ans = sc.next().charAt(0);
 
-    scanner.close();
+        } while (ans == 'Y' || ans == 'y');
+
+        sc.close();
     }
 }
